@@ -1,0 +1,20 @@
+Bu dosya tdk.py tara komutunun sinama dosyasidir. Bilerek yerlestirilmis 14 hata
+ve 4 tuzak icerir. Beklenen sonuc: Toplam bulgu: 14
+
+## Teknik Özellikler Ve Donanım Listesi
+Pakette herşey düşünüldü, birşey eksik kalmadı.
+Hiç bir bayi bu fiyatı veremez, bir kaç gün içinde dönüş yapın.
+Masa yada sehpa seçeneği var.
+Model A — sessiz ve dayanıklı bir kompresör.
+Bu sadece bir masa değil, aynı zamanda bir çalışma alanıdır.
+Ürünlerimiz Eskişehir'de üretilmekte olup kalite kontrolden geçirilmektedir ve sevk edilmektedir.
+Makinenin ağırlığı 1,680 kg, boyu 2.7 m olarak belirlenmiştir.
+Hızlı kurulmak. Kolay taşınmak. Az yer kaplamak.
+Sessiz olan, paslanmaz olan ve hafif olan bir gövde.
+Malesef bu model stokta yok.
+
+Tuzaklar (yakalanmamali):
+Eskişehir · Lyon · Toronto
+// Kod yorumu — okura gitmez
+Toplam ağırlık 1.680 kg, yükseklik 2,15 m.
+Yedek filtre K-310 ve K-470 modelleriyle uyumludur.

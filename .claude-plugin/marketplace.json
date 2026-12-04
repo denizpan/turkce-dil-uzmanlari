@@ -1,0 +1,18 @@
+{
+  "name": "turkce-dil-uzmanlari",
+  "owner": {
+    "name": "Deniz Arsan"
+  },
+  "metadata": {
+    "description": "Türkçe ve İngilizce çeviri ve dil denetimi. Selma: Türkçe dil uzmanı ve çeviri denetçisi. Clara: İngilizce dil uzmanı ve çeviri denetçisi. dogal-ceviri: ortak ölçüt, canlı TDK sorgu aracı, çeviri kokusu sınavları, sanayi ve ihracat TR-EN sözlüğü. insan-gibi-yazma ve insan-gibi-yeniden-yazma: doğal iş metni.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "turkce-dil-uzmanlari",
+      "source": "./",
+      "description": "Türkçe ve İngilizce çeviri ve dil denetimi. Selma: Türkçe dil uzmanı ve çeviri denetçisi. Clara: İngilizce dil uzmanı ve çeviri denetçisi. dogal-ceviri: ortak ölçüt, canlı TDK sorgu aracı, çeviri kokusu sınavları, sanayi ve ihracat TR-EN sözlüğü. insan-gibi-yazma ve insan-gibi-yeniden-yazma: doğal iş metni.",
+      "version": "0.1.0"
+    }
+  ]
+}
