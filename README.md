@@ -93,6 +93,7 @@ Bu paket bağımsız bir çalışmadır; Türk Dil Kurumu ile bir bağı yoktur.
 - [denetci-ajani](https://github.com/denizpan/denetci-ajani): bir işe "bitti" denmeden önce onu doğrulayan bağımsız denetçi ajanı
 - [kling-ai-skill](https://github.com/denizpan/kling-ai-skill): Kling AI video rehberi
 - [elevenlabs-skill](https://github.com/denizpan/elevenlabs-skill): ElevenLabs rehberi
+- [chatgpt-claude-bridge](https://github.com/denizpan/chatgpt-claude-bridge): Claude Code ile Codex'in birbirine mesaj bıraktığı yerel posta kutusu (İngilizce ve Türkçe)
 
 ## Lisans
 
